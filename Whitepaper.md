@@ -29,7 +29,7 @@ A developer (or development team) would like to address a known issue in the cry
 Security and decentralization are paramount.
 
 ## PII / User Data Security
-The strategy to address user security is to store as little user data as possible.  Pseudonyms and wallet addresses will be accessed using separate API calls and stored in separate tables.
+The strategy to address user security is to store as little user data as possible.  Pseudonyms and wallet addresses will be accessed using separate API calls and stored in separate tables this will encourage developers to consider how organizations might use screen scraping to aggregate data which might jeopardize user anonymity.
 
 ## Decentralization
 It is the intent of this project to assess and choose a proper method to store all data in a decentralized manner.  This will ensure the backend is resistant to denial of service attacks or regulatory agencies bringing shutting the system down.
