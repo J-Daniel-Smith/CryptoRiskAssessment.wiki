@@ -6,7 +6,7 @@
 
 
 # Problem Definition
-Currently, there are no tools widely available that allow Consumers and Investors interested in Cryptocurrency to jump start their research or leverage research done by others.  Today, individuals must spend hours scouring the internet to dig up information on projects, associated developers/team members, and opinions.  Still, very few people are applying risk management principles. Some headway has been made regarding this via spreadsheets available at (thebitcoin.pub)[https://thebitcoin.pub/], however, this approach (although a giant step in the right direction) is far from ideal.
+Currently, there are no tools widely available that allow Consumers and Investors interested in Cryptocurrency to jump start their research or leverage research done by others.  Today, individuals must spend hours scouring the internet to dig up information on projects, associated developers/team members, and opinions.  Still, very few people are applying risk management principles. Some headway has been made regarding this via spreadsheets available at [thebitcoin.pub](https://thebitcoin.pub/), however, this approach (although a giant step in the right direction) is far from ideal.
 
 
 # Mission Statement
