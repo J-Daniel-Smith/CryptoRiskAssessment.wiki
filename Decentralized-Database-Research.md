@@ -1,0 +1,9 @@
+* https://developers.ipdb.io/docs - This solution is less than ideal for the amount of data that is likely to be stored regarding each currency.  Currently, this is setup to facilitate transactions of 1KB on average.  The overhead of compression or hashing data would make this unfeasible for a performant web application.  So production costs would be prohibitive although this would like speed development process.
+
+* Rolling our own BigChainDB instance <https://www.bigchaindb.com/>.  This system seems to be geared toward blockchain transactions.  Bottom line is we have no need massive distribution but it is unlikely we need an actual blockchain.
+
+* Amazon (any database offering) / Google (Cloud Spanner) - These options give a single organization too much leverage over our project.  Although commonly used and would arguably make development easier, these solutions are not cross compatible.  This would necessitate putting all of our data in a single corporate basket which I personally find less than ideal.
+
+* ChainBase, (used by <https://steemit.com>).  An interesting and proven performant platform.  The only issues I know of are with adding new nodes, you have to have a way to export and import all of the data that will be hardware independent.   Likely this could be addressed with JSON or XML.  One other issue is outside of the SteemIt github documents, there doesn't seem to be much in the way of developer or administrator information available.
+
+* IPFS with Column store combo: <https://github.com/ipfs-shipyard/tevere>.  This looks promising.  I will need to setup a working test to assess the viability. 
