@@ -1,15 +1,15 @@
 # Index
-## Problem Definition
-## Mission Statement
-## User Story
-## Risk Assessment
+* [[Problem Definition|Whitepaper]]
+* [[Mission Statement|Whitepaper]]
+* [[User Story|Whitepaper]]
+* [[Risk Assessment|Whitepaper]]
 
 
 # Problem Definition
 Currently, there are no tools widely available that allow Consumers and Investors interested in Cryptocurrency to jump start their research or leverage research done by others.  Today, individuals must spend hours scouring the internet to dig up information on projects, associated developers/team members, and opinions.  Still, very few people are applying risk management principles. Some headway has been made regarding this via spreadsheets available at (thebitcoin.pub)[https://thebitcoin.pub/], however, this approach (although a giant step in the right direction) is far from ideal.
 
 
-# [Mission Statement]
+# Mission Statement
 Enable crowd sourced risk assessment of cryptocurrency related projects by: 
 1. Speed up development of new solutions by creating a backend (database and API's). This will allow interested developers to focus on user experience and creation of amazing User Interfaces.
 
@@ -21,11 +21,11 @@ Enable crowd sourced risk assessment of cryptocurrency related projects by:
 4. Work with other interested development projects to facilitate requested concerns, enhancements, and features.
 
 
-# [User Story]
+# User Story
 A developer (or development team) would like to address a known issue in the cryptocurrency space, enabling users to publish risk assessment oriented reviews of various projects.  The developer finds this repository (perhaps from a link and description posted on a forum) and speeds their development by leveraging the backend work done.
 
 
-# [Risk Assessment]
+# Risk Assessment
 Security and decentralization are paramount.
 
 ## PII / User Data Security
@@ -33,3 +33,9 @@ The strategy to address user security is to store as little user data as possibl
 
 ## Decentralization
 It is the intent of this project to assess and choose a proper method to store all data in a decentralized manner.  This will ensure the backend is resistant to denial of service attacks or regulatory agencies bringing shutting the system down.
+
+## Data Loss / Availability
+Once a decentralization platform has been chosen we will be able to better speak to these issues.  However, the goal of decentralization would be to ensure redundancy and load balancing.
+
+## Monetary Risks
+We are not actively seeking any funding.  If this project benefits you, then feel free to provide a donation.  This project is freely available to pull, fork or profit from.  My goal is to speed development of a platform I can use to share risk assessments with other people.
