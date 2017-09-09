@@ -1,8 +1,8 @@
-# Index
-* [[Problem Definition|Whitepaper]]
-* [[Mission Statement|Whitepaper]]
-* [[User Story|Whitepaper]]
-* [[Risk Assessment|Whitepaper]]
+# Contents
+* Problem Definition
+* Mission Statement
+* User Story
+* Risk Assessment
 
 
 # Problem Definition
